@@ -1,3 +1,6 @@
+<img width="440" height="280" alt="Screenshot 2026-08-28 141714" src="https://github.com/user-attachments/assets/d49aa18c-bf47-4876-bb7b-c4eccfe8478a" />
+<img width="437" height="246" alt="Screenshot 2026-08-28 141729" src="https://github.com/user-attachments/assets/7c5980cf-caf2-4f40-9f56-88a6480e21a5" />
+<img width="440" height="280" alt="Screenshot 2026-08-28 141714" src="https://github.com/user-attachments/assets/9d42d213-8ecb-4e98-978b-f87a7abafaaf" />
 # 📊 Sales Data Analysis
 
 ## 📝 Project Overview
